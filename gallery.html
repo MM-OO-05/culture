@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <title>影人图鉴 · 生旦净丑皆有影</title>
+  <meta name="description" content="按生旦净丑四行当认识皮影影人的造型、用色与镂刻特点，可分类筛选并放大查看。">
+  <meta name="theme-color" content="#241C18">
+  <!-- 部署到正式域名后，把下面三处 example.com 换成你的域名 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="灯影千年 · 中国皮影戏">
+  <meta property="og:title" content="影人图鉴 · 生旦净丑皆有影">
+  <meta property="og:description" content="按生旦净丑四行当认识皮影影人的造型、用色与镂刻特点，可分类筛选并放大查看。">
+  <meta property="og:image" content="https://example.com/images/figure-sheng.png">
+  <meta property="og:url" content="https://example.com/gallery.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/base.css?v=32">
+  <link rel="stylesheet" href="css/layout.css?v=32">
+  <link rel="stylesheet" href="css/components.css?v=32">
+  <link rel="stylesheet" href="css/swiper-bundle.min.css?v=32">
+  <link rel="stylesheet" href="css/pages.css?v=32">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" title="返回首页">
+        <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="灯影千年皮影标志">
+          <g fill="none" stroke="#8C4A2F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M22 56c0-9-3-14-3-21 0-9 6-16 15-16 8 0 13 5 13 12 0 5-3 8-7 9l-3 1c-1 5 1 9 3 13"></path>
+            <path d="M36 18c2-5 6-9 12-10"></path>
+            <path d="M41 21c3-4 8-7 13-5"></path>
+          </g>
+          <circle cx="31" cy="26" r="1.7" fill="#9E2B25"></circle>
+          <path d="M25 33c3 2 6 2 9 0" stroke="#9E2B25" stroke-width="1.4" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">灯影千年</span>
+          <span class="brand-en">Shadow Puppetry</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="history.html">皮影溯源</a></li>
+          <li><a href="craft.html">制作技艺</a></li>
+          <li><a href="gallery.html" class="active" aria-current="page">影人图鉴</a></li>
+          <li><a href="experience.html">互动体验</a></li>
+          <li><a href="about.html">传承与关于</a></li>
+        </ul>
+      </nav>
+
+      <aside class="music-player is-collapsed" aria-label="背景音乐控制">
+        <button class="music-btn" type="button" aria-label="播放背景音乐">
+          <span class="icon-play"></span>
+          <span class="icon-pause"></span>
+        </button>
+        <input class="music-vol" type="range" min="0" max="100" value="30" aria-label="背景音乐音量">
+        <span class="music-label">琵琶与箫</span>
+        <button class="music-toggle" type="button">展开</button>
+      </aside>
+      <span class="nav-seal" title="皮影"><img src="images/piyingkez.png" alt="皮影印章" width="400" height="403" decoding="async"></span>
+    </div>
+  </header>
+
+  <a class="skip-link" href="#main-content">跳转到主内容</a>
+  <main id="main-content" tabindex="-1">
+  <section class="page-head">
+    <div class="container">
+      <h1>影人图鉴</h1>
+      <p class="page-desc">生旦净丑，各有脸谱与身段。点开一张，看清那些镂空的孔洞。</p>
+      <p class="breadcrumb"><a href="index.html">首页</a><span>／</span>影人图鉴</p>
+    </div>
+  </section>
+
+  <!-- ==================== 分类筛选 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar" role="group" aria-label="按行当筛选">
+        <button class="filter-btn is-on" type="button" data-filter="all">全部</button>
+        <button class="filter-btn" type="button" data-filter="sheng">生</button>
+        <button class="filter-btn" type="button" data-filter="dan">旦</button>
+        <button class="filter-btn" type="button" data-filter="jing">净</button>
+        <button class="filter-btn" type="button" data-filter="chou">丑</button>
+      </div>
+
+      <!-- 并排对比：勾两张影人后出现 -->
+      <div class="compare-bar" id="compare-bar" hidden>
+        <p class="compare-tip" id="compare-tip"></p>
+        <div class="compare-actions">
+          <button class="btn btn--solid btn--small" id="compare-open" type="button">并排对比</button>
+          <button class="btn btn--ghost btn--small" id="compare-clear" type="button">清空</button>
+        </div>
+      </div>
+
+      <div class="figure-swiper swiper" role="region" aria-label="影人图鉴轮播">
+        <div class="swiper-wrapper">
+          <article class="figure-item swiper-slide" data-type="sheng" data-hat="盔头插两根长翎" data-eye="抬眼亮相，目光正前" data-hand="持棍，五指并拢成拳" tabindex="0">
+            <div class="frame frame--lamp">
+              <img src="images/figure-sheng.png" alt="皮影武生影人：插雉鸡翎、持棍亮相" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <h3>武生</h3>
+            <p class="figure-role">生 · 武行</p>
+            <p class="figure-desc">盔头插两根长翎，靠旗与铠甲用大块面镂空，线条刚劲。翎子是影戏里最出效果的部分——一抖一甩，风就起来了。</p>
+          </article>
+
+          <article class="figure-item swiper-slide" data-type="dan" data-hat="头饰繁密，贴片花钿" data-eye="垂目含情，眼线细长" data-hand="举袖遮面，指尖并拢上翘" tabindex="0">
+            <div class="frame frame--lamp">
+              <img src="images/figure-dan.png" alt="皮影旦角影人：举袖侧立、头饰繁密" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <h3>旦角</h3>
+            <p class="figure-role">旦 · 文行</p>
+            <p class="figure-desc">脸型瘦长，衣纹细如发丝，用藤黄与朱砂薄染，透光时最好看。举手投足慢，唱腔也慢。</p>
+          </article>
+
+          <article class="figure-item swiper-slide" data-type="jing" data-hat="扎巾光头，额顶饱满" data-eye="豹头环眼，瞪目如铃" data-hand="握拳外张，臂膀下沉" tabindex="0">
+            <div class="frame frame--lamp">
+              <img src="images/figure-jing.png" alt="皮影净角影人：豹头环眼、粗犷铠甲" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <h3>净角</h3>
+            <p class="figure-role">净 · 花脸</p>
+            <p class="figure-desc">豹头环眼、额头饱满，墨黑与朱砂压住画面。身形短而重，适合演猛将、判官一类角色。</p>
+          </article>
+
+          <article class="figure-item swiper-slide" data-type="chou" data-hat="软巾歪戴，帽翅短小" data-eye="眯眼斜视，鼻头圆大" data-hand="手摇团扇，指节松散" tabindex="0">
+            <div class="frame frame--lamp">
+              <img src="images/figure-chou.png" alt="皮影丑角影人：圆脸短身、手摇团扇" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <h3>丑角</h3>
+            <p class="figure-role">丑 · 滑稽</p>
+            <p class="figure-desc">圆脸短身、鼻头圆大，色块明快，动作夸张。台上逗趣的活儿，多半交给这一行。</p>
+          </article>
+        </div>
+        <div class="swiper-pagination" aria-label="影人分页"></div>
+        <button class="figure-swiper-prev swiper-button-prev" type="button" aria-label="上一位影人"></button>
+        <button class="figure-swiper-next swiper-button-next" type="button" aria-label="下一位影人"></button>
+      </div>
+
+      <p class="note">提示：点击任意一张影人，或聚焦后按 Enter／空格，可放大查看（灯箱）；按 Esc 或点击遮罩即可关闭；上方按钮可按行当筛选。</p>
+    </div>
+  </section>
+
+  <!-- ==================== 行当速查表 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>四行当速查</h2>
+        <p class="sub">看脸、看身、看颜色，大致就能认出是谁</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data">
+          <caption>表 1　生旦净丑四行当的造型特征</caption>
+          <thead>
+            <tr>
+              <th scope="col">行当</th>
+              <th scope="col">脸型与身段</th>
+              <th scope="col">主要用色</th>
+              <th scope="col">常见角色</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>生</td>
+              <td>脸型方正，身架挺拔，武生插翎、文生持扇</td>
+              <td>藤黄为辅，墨线定形</td>
+              <td>书生、将军、帝王</td>
+            </tr>
+            <tr>
+              <td>旦</td>
+              <td>脸型瘦长，衣纹细密，动作缓慢</td>
+              <td>朱砂、藤黄薄染，透光柔和</td>
+              <td>小姐、夫人、仙女</td>
+            </tr>
+            <tr>
+              <td>净</td>
+              <td>头大身短，豹头环眼，块面粗犷</td>
+              <td>墨黑压朱砂，对比最强</td>
+              <td>猛将、判官、番王</td>
+            </tr>
+            <tr>
+              <td>丑</td>
+              <td>圆脸短身，鼻头圆大，动作夸张</td>
+              <td>色块明快，少用重墨</td>
+              <td>小吏、店家、丑婆</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">说明：以上为便于初学者辨认的概括，各地流派在脸谱与配色上差异很大，不作绝对化表述。</p>
+    </div>
+  </section>
+
+  <!-- ==================== 影人部件 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="split-text">
+          <h2>一个人，拆成十几件</h2>
+          <p>
+            舞台上的影人看似完整，其实是拆开刻、再缀起来的。头可以换，身子不必重刻——
+            老艺人一套箱里常备许多头，换个头就是另一个角色。这种“模块化”的做法，
+            让一个小戏班能用几十件影人演上百出戏。
+          </p>
+          <ul class="diamond-list">
+            <li><strong>头：</strong>分生旦净丑诸式，单独存放，随戏更换。</li>
+            <li><strong>身：</strong>分蟒、靠、褶子等服式，决定角色身份。</li>
+            <li><strong>四肢：</strong>上臂、下手、双腿分件，关节处以线连缀。</li>
+            <li><strong>签：</strong>颈签主控全身，双手签分管动作，脚签极少使用。</li>
+          </ul>
+          <blockquote class="inset">看影人的时候不妨留意关节：那里的一小段棉线，就是它能走路、能打斗的秘密。</blockquote>
+        </div>
+        <div class="split-media">
+          <div class="frame frame--lamp">
+            <img src="images/figure-chou.png" alt="皮影丑角影人，可见头身分件与关节连缀" width="620" height="827" loading="lazy" decoding="async">
+          </div>
+          <p class="caption">丑角：头、身、四肢分件缀结</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 看图说艺 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="split">
+        <div class="split-text">
+          <h2>为什么影人身上全是洞</h2>
+          <p>
+            影人没有五官细节，靠的是轮廓与镂空。刻出的孔洞在灯下透光，形成类似工笔画的层次：
+            密处成暗纹，疏处透亮光，远看便有了刺绣的质感。这也是影人不能画得太“满”的原因——
+            画满了，光就进不来。
+          </p>
+          <ul class="diamond-list">
+            <li><strong>看轮廓：</strong>行当不同，头身比例与姿态就不一样。</li>
+            <li><strong>看刀口：</strong>直线利落、曲线圆转，都是手上的功夫。</li>
+            <li><strong>看颜色：</strong>朱砂压场面，藤黄提亮，墨色定边。</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="frame frame--scroll">
+            <img src="images/craft-step-02.webp" alt="刻刀在皮上刻出鱼鳞状镂空纹样的特写插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="caption">一刀一刀刻出来的“透光”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 皮影小词典 ==================== -->
+  <section class="section" aria-labelledby="glossary-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="glossary-heading">皮影小词典</h2>
+        <p class="sub">从影人部件、操纵到唱腔，认识几个常听到的词</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="glossary-swiper swiper" role="region" aria-label="皮影小词典">
+        <div class="swiper-wrapper">
+          <article class="card glossary-card swiper-slide">
+            <h3>头茬</h3>
+            <p>影人的头部造型，常单独制作、按角色更换。</p>
+            <span class="tag">造型</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>戳子</h3>
+            <p>影人的衣身部分，与头部和四肢缀接。</p>
+            <span class="tag">造型</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>镂空</h3>
+            <p>刻出透光孔洞，灯下显出影人纹样层次。</p>
+            <span class="tag">造型</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>签子</h3>
+            <p>颈签控全身，手签分管动作，艺人以签操纵影人。</p>
+            <span class="tag">操纵</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>影窗</h3>
+            <p>灯光投影的白幕，观众隔幕观看影戏。</p>
+            <span class="tag">操纵</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>碗碗腔</h3>
+            <p>陕西影戏常见唱腔，声调高亢，一句拖腔能压过锣鼓。</p>
+            <span class="tag">唱腔</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>老腔</h3>
+            <p>陕西皮影常见唱腔，唱声高亢，锣鼓鲜明。</p>
+            <span class="tag">唱腔</span>
+          </article>
+          <article class="card glossary-card swiper-slide">
+            <h3>乐亭影调</h3>
+            <p>唐山皮影常用唱腔，婉转清亮，讲究“甩腔”。</p>
+            <span class="tag">唱腔</span>
+          </article>
+        </div>
+        <div class="swiper-pagination" aria-label="词典分页"></div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ==================== 灯箱 ==================== -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="影人放大查看">
+    <button class="lb-close" type="button" aria-label="关闭">×</button>
+    <div class="lb-swiper swiper" role="region" aria-label="影人灯箱轮播">
+      <div class="swiper-wrapper"></div>
+      <button class="lb-prev swiper-button-prev" type="button" aria-label="上一位影人"></button>
+      <button class="lb-next swiper-button-next" type="button" aria-label="下一位影人"></button>
+    </div>
+    <p class="lb-caption">武生</p>
+  </div>
+  <!-- ==================== 影人并排对比 ==================== -->
+  <div class="compare-modal" id="compare-modal" hidden>
+    <div class="compare-panel" role="dialog" aria-modal="true" aria-labelledby="compare-title">
+      <button class="compare-close" id="compare-close" type="button" aria-label="关闭对比">×</button>
+      <h2 class="compare-title" id="compare-title">影人并排对比</h2>
+      <div class="compare-grid">
+        <figure class="compare-col">
+          <img id="compare-img-a" alt="">
+          <figcaption id="compare-name-a"></figcaption>
+          <dl class="compare-attrs" id="compare-attrs-a"></dl>
+        </figure>
+        <figure class="compare-col">
+          <img id="compare-img-b" alt="">
+          <figcaption id="compare-name-b"></figcaption>
+          <dl class="compare-attrs" id="compare-attrs-b"></dl>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>灯影千年</h3>
+        <p>本站为“中国传统文化·皮影戏”主题原创网站，站内文字、插画、影人图形与音频均为原创或经 AI 辅助生成后二次加工，仅供学习交流，未经许可不得商用。</p>
+        <p class="copyright">© 2026.12.22　刘婧毓</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>制作人员</h3>
+        <ul>
+          <li>刘婧毓</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>反馈与说明</h3>
+        <ul>
+          <li>反馈：<a href="about.html#guestbook">观众留言板</a></li>
+          <li>说明：<a href="about.html#contact">联系与反馈</a></li>
+        
+        </ul>
+      </div>
+
+      <p class="footer-bottom">本站以 HTML + CSS + JavaScript 编写，仅图鉴页与溯源页引入 Swiper 轮播库</p>
+    </div>
+  </footer>
+
+  <audio id="bgm" src="audio/bgm-gallery.mp3" preload="auto" loop></audio>
+  <button class="to-top" type="button" aria-label="返回顶部">顶</button>
+
+  <script src="js/swiper-bundle.min.js?v=32"></script>
+  <script src="js/main.js?v=32"></script>
+  <script src="js/music.js?v=33"></script>
+  <script src="js/gallery.js?v=32"></script>
+</body>
+</html>

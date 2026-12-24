@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <title>互动体验 · 亲手挑一次灯</title>
+  <meta name="description" content="皮影戏小问答、手工体验场次预约表单与背景音乐试听，边玩边认识这门光影艺术。">
+  <meta name="theme-color" content="#241C18">
+  <!-- 部署到正式域名后，把下面三处 example.com 换成你的域名 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="灯影千年 · 中国皮影戏">
+  <meta property="og:title" content="互动体验 · 亲手挑一次灯">
+  <meta property="og:description" content="皮影戏小问答、手工体验场次预约表单与背景音乐试听，边玩边认识这门光影艺术。">
+  <meta property="og:image" content="https://example.com/images/card-index-04.jpg">
+  <meta property="og:url" content="https://example.com/experience.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/base.css?v=32">
+  <link rel="stylesheet" href="css/layout.css?v=32">
+  <link rel="stylesheet" href="css/components.css?v=32">
+  <link rel="stylesheet" href="css/pages.css?v=32">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" title="返回首页">
+        <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="灯影千年皮影标志">
+          <g fill="none" stroke="#8C4A2F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M22 56c0-9-3-14-3-21 0-9 6-16 15-16 8 0 13 5 13 12 0 5-3 8-7 9l-3 1c-1 5 1 9 3 13"></path>
+            <path d="M36 18c2-5 6-9 12-10"></path>
+            <path d="M41 21c3-4 8-7 13-5"></path>
+          </g>
+          <circle cx="31" cy="26" r="1.7" fill="#9E2B25"></circle>
+          <path d="M25 33c3 2 6 2 9 0" stroke="#9E2B25" stroke-width="1.4" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">灯影千年</span>
+          <span class="brand-en">Shadow Puppetry</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="history.html">皮影溯源</a></li>
+          <li><a href="craft.html">制作技艺</a></li>
+          <li><a href="gallery.html">影人图鉴</a></li>
+          <li><a href="experience.html" class="active" aria-current="page">互动体验</a></li>
+          <li><a href="about.html">传承与关于</a></li>
+        </ul>
+      </nav>
+
+      <aside class="music-player is-collapsed" aria-label="背景音乐控制">
+        <button class="music-btn" type="button" aria-label="播放背景音乐">
+          <span class="icon-play"></span>
+          <span class="icon-pause"></span>
+        </button>
+        <input class="music-vol" type="range" min="0" max="100" value="26" aria-label="背景音乐音量">
+        <span class="music-label">竹笛与铃</span>
+        <button class="music-toggle" type="button">展开</button>
+      </aside>
+      <span class="nav-seal" title="皮影"><img src="images/piyingkez.png" alt="皮影印章" width="400" height="403" decoding="async"></span>
+    </div>
+  </header>
+
+  <a class="skip-link" href="#main-content">跳转到主内容</a>
+  <main id="main-content" tabindex="-1">
+  <section class="page-head">
+    <div class="container">
+      <h1>互动体验</h1>
+      <p class="page-desc">先答三道小题，再预约一次挑灯的机会。看戏容易，动手才知难。</p>
+      <p class="breadcrumb"><a href="index.html">首页</a><span>／</span>互动体验</p>
+    </div>
+  </section>
+
+  <!-- ==================== 影窗操纵台 ==================== -->
+  <section class="section" aria-labelledby="stage-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="stage-heading">影窗操纵台</h2>
+        <p class="sub">拖动影人，调一调灯，亲手挑一次灯</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="stage-layout">
+        <div class="stage-window" id="stage-window" role="img" aria-label="一盏灯的影窗，可拖动影人并调节亮度">
+          <div class="stage-light" id="stage-light"></div>
+          <img class="stage-puppet" id="stage-puppet" src="images/figure-sheng.png" alt="影窗中的武生影人，可拖动" width="620" height="827" loading="lazy" decoding="async">
+          <span class="stage-hint" id="stage-hint">按住影人拖动 · 方向键微调</span>
+        </div>
+
+        <div class="stage-panel">
+          <h3>挑灯有法</h3>
+          <p>影窗后面，全靠一双手和一根竹签。试试换个人物、调一调灯，看看影子在幕上怎么变。</p>
+
+          <div class="stage-field">
+            <label class="stage-label" for="stage-play">选一出戏</label>
+            <select class="form-control stage-select" id="stage-play">
+              <option value="">随便看看（不选）</option>
+              <option value="xixiang">西厢记 · 文戏</option>
+              <option value="baishe">白蛇传 · 情戏</option>
+              <option value="sanguo">三英战吕布 · 武戏</option>
+              <option value="xiaoerhei">小二黑结婚 · 乡土戏</option>
+            </select>
+            <p class="note">选一出戏，影人和灯火会跟着换一种脾气。</p>
+          </div>
+
+          <div class="stage-field">
+            <span class="stage-label">换一个影人</span>
+            <div class="role-switch" role="group" aria-label="切换影人行当">
+              <button type="button" class="role-btn is-on" data-role="sheng" aria-pressed="true">生</button>
+              <button type="button" class="role-btn" data-role="dan" aria-pressed="false">旦</button>
+              <button type="button" class="role-btn" data-role="jing" aria-pressed="false">净</button>
+              <button type="button" class="role-btn" data-role="chou" aria-pressed="false">丑</button>
+            </div>
+          </div>
+
+          <div class="stage-field">
+            <label class="stage-label" for="lamp-range">灯光亮度 <span id="lamp-value">70%</span></label>
+            <input type="range" class="lamp-range" id="lamp-range" min="15" max="100" value="70" aria-label="调节影窗灯光亮度">
+            <p class="note">灯调暗，影子的轮廓会更柔；调亮，雕花的纹路更清楚。</p>
+          </div>
+
+          <div class="stage-field">
+            <button type="button" class="btn btn--small" id="stage-reset">复位影人</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ==================== 翻牌配对 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>翻牌配对</h2>
+        <p class="sub">六对行话，翻开两张，看看能不能配上</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="pair-band">
+        <span id="pair-count" role="status" aria-live="polite">已配对 0 / 6 对</span>
+        <span id="pair-tries">翻牌 0 次</span>
+        <button class="btn btn--ghost btn--small" id="pair-reset" type="button">重新洗牌</button>
+      </div>
+
+      <ul class="pair-grid reveal" id="pair-grid" aria-label="皮影行话配对卡牌"></ul>
+
+      <p class="note">先点一张术语，再点一张解释。配上了就留在桌上，配错了 0.7 秒后盖回去。</p>
+    </div>
+  </section>
+<!-- ==================== 知识问答 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>三道小题，试试眼力</h2>
+        <p class="sub">点一下选项，立刻知道对不对</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="quiz reveal">
+        <h3>皮影小问答</h3>
+
+        <div class="quiz-question" data-answer="b" data-tip="影人身上的孔洞就是为透光而刻的。">
+          <h4>1. 影人身上大量镂空，最主要的作用是什么？</h4>
+          <div class="quiz-options">
+            <button type="button" data-value="a">减轻重量，便于携带</button>
+            <button type="button" data-value="b">透光成纹，形成层次与质感</button>
+            <button type="button" data-value="c">方便用线缝在幕布上</button>
+          </div>
+          <p class="quiz-feedback"></p>
+        </div>
+
+        <div class="quiz-question" data-answer="a" data-tip="宋代城市商业演出兴盛，影戏随之成熟。">
+          <h4>2. 一般认为，有文献与实物可证的成熟影戏出现在哪个时期？</h4>
+          <div class="quiz-options">
+            <button type="button" data-value="a">宋代</button>
+            <button type="button" data-value="b">汉代</button>
+            <button type="button" data-value="c">清代</button>
+          </div>
+          <p class="quiz-feedback"></p>
+        </div>
+
+        <div class="quiz-question" data-answer="c" data-tip="颈、双手、双脚装杆，竹签越多，动作越细。">
+          <h4>3. 一副常见的影人，竹签一般装在哪些部位？</h4>
+          <div class="quiz-options">
+            <button type="button" data-value="a">只在头顶</button>
+            <button type="button" data-value="b">只装在双脚</button>
+            <button type="button" data-value="c">颈部与双手、双脚</button>
+          </div>
+          <p class="quiz-feedback"></p>
+        </div>
+
+        <p class="quiz-score" id="quiz-score" role="status" aria-live="polite">已作答 0 / 3 题，答对 0 题。</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- ==================== 锣鼓节奏 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>锣鼓节奏</h2>
+        <p class="sub">八个点依次亮起，亮点的那一下敲铜锣</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="beat-stage">
+        <ol class="beat-row" id="beat-row" aria-label="八个节拍"></ol>
+
+        <div class="beat-patterns" role="group" aria-label="锣鼓点子">
+          <span class="beat-patterns-label">点子</span>
+          <button class="beat-pattern-btn is-on" type="button" data-pattern="base">基础八拍</button>
+          <button class="beat-pattern-btn" type="button" data-pattern="jiji">急急风</button>
+          <button class="beat-pattern-btn" type="button" data-pattern="siji">四击头</button>
+          <button class="beat-pattern-btn" type="button" data-pattern="manchang">慢长锤</button>
+          <button class="beat-pattern-btn" type="button" data-pattern="zouma">走马点</button>
+        </div>
+
+        <div class="beat-actions">
+          <button class="btn btn--solid" id="beat-start" type="button">开始</button>
+          <button class="btn btn--ghost" id="beat-hit" type="button">敲锣（空格）</button>
+          <div class="beat-speed" role="group" aria-label="节拍速度">
+            <button class="beat-speed-btn" type="button" data-gap="880">慢</button>
+            <button class="beat-speed-btn is-on" type="button" data-gap="700">中</button>
+            <button class="beat-speed-btn" type="button" data-gap="540">快</button>
+          </div>
+        </div>
+
+        <p class="beat-hint">先挑个点子，再点“开始”：听到三下预备鼓点后，亮点亮起的那一下按空格或点“敲锣”；虚线格是空拍，不用敲。</p>
+        <p class="beat-result" id="beat-result" role="status" aria-live="polite">还没开始。点“开始”，跟着亮点敲。</p>
+      </div>
+    </div>
+  </section>
+<!-- ==================== 预约表单 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>预约一次手工体验</h2>
+        <p class="sub">演示表单，提交不会真实发送数据</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="grid grid--2">
+        <form class="form-card" id="booking-form" novalidate>
+          <div class="form-row">
+            <label for="name">姓名 <span class="required">*</span></label>
+            <input class="form-control" type="text" id="name" name="name" placeholder="请填写真实姓名" autocomplete="name">
+          </div>
+
+          <div class="form-row">
+            <label for="email">邮箱 <span class="required">*</span></label>
+            <input class="form-control" type="email" id="email" name="email" placeholder="用于接收预约确认" autocomplete="email">
+          </div>
+
+          <div class="form-row">
+            <label for="phone">手机号</label>
+            <input class="form-control" type="tel" id="phone" name="phone" placeholder="选填，填写需为 11 位数字">
+          </div>
+
+          <div class="form-row">
+            <label for="session">想参加的场次</label>
+            <select class="form-control" id="session" name="session">
+              <option value="sat-am">周六上午 · 认识影人与行当</option>
+              <option value="sat-pm">周六下午 · 上手刻一张小样</option>
+              <option value="sun-am">周日上午 · 挑灯操纵入门</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label>同行人数</label>
+            <div class="radio-group">
+              <label><input type="radio" name="people" value="1" checked>1 人</label>
+              <label><input type="radio" name="people" value="2">2 人</label>
+              <label><input type="radio" name="people" value="3">3 人以上</label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="note">备注</label>
+            <textarea class="form-control" id="note" name="note" placeholder="例如：想了解镂刻，或有同行的小朋友"></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="check-group">
+              <label><input type="checkbox" id="agree" name="agree">我已阅读并同意预约须知（活动为教学演示）</label>
+            </div>
+            <p class="form-hint">带 <span class="required">*</span> 的为必填项；手机号为选填，填写时需为 11 位数字。</p>
+          </div>
+
+          <button class="btn btn--solid" type="submit">提交预约</button>
+          <div class="form-msg" id="form-msg" role="status" aria-live="polite"></div>
+        </form>
+
+        <div>
+          <h3>体验课上做什么</h3>
+          <p>
+            一次两小时的手工课，大致按“看—摸—刻—演”四步走：先看一段影戏，再摸一摸皮料的厚薄，
+            然后用刻刀在边角料上试走几刀，最后举着自己刻的小影人到灯前演一小段。
+          </p>
+          <ul class="diamond-list">
+            <li><strong>看：</strong>灯箱、影窗、影人三样东西怎么配合。</li>
+            <li><strong>摸：</strong>皮料的厚薄与透光，是判断工艺的第一道关。</li>
+            <li><strong>刻：</strong>先从直线与弧线练起，不急着刻花纹。</li>
+            <li><strong>演：</strong>三根竹签怎么配合，动作才不僵。</li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <h3>先听一段配乐</h3>
+          <p class="note" style="margin-bottom:10px;">
+            下面这段音乐由本站合成，模拟竹笛与轻击节拍的古风氛围，可试听后决定要不要开启页面背景音乐。
+          </p>
+          <audio controls preload="none" src="audio/bgm-experience.mp3" aria-label="体验课配乐试听" style="width:100%;">
+            您的浏览器不支持音频播放。
+          </audio>
+
+          <div class="frame frame--haitang" style="margin-top:26px;">
+            <img src="images/card-index-04.jpg" alt="灯前双手举起影人试影，两个孩子在一旁观看" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="caption">灯一亮，先围上来的总是孩子</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>灯影千年</h3>
+        <p>本站为“中国传统文化·皮影戏”主题原创网站，站内文字、插画、影人图形与音频均为原创或经 AI 辅助生成后二次加工，仅供学习交流，未经许可不得商用。</p>
+        <p class="copyright">© 2026.12.22　刘婧毓</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>制作人员</h3>
+        <ul>
+          <li>刘婧毓</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>反馈与说明</h3>
+        <ul>
+          <li>反馈：<a href="about.html#guestbook">观众留言板</a></li>
+          <li>说明：<a href="about.html#contact">联系与反馈</a></li>
+        </ul>
+      </div>
+
+      <p class="footer-bottom">本站以 HTML + CSS + JavaScript 编写，仅图鉴页与溯源页引入 Swiper 轮播库</p>
+    </div>
+  </footer>
+
+  <audio id="bgm" src="audio/bgm-experience.mp3" preload="auto" loop></audio>
+  <button class="to-top" type="button" aria-label="返回顶部">顶</button>
+
+  <script src="js/main.js?v=32"></script>
+  <script src="js/music.js?v=33"></script>
+  <script src="js/extra.js?v=32"></script>
+</body>
+</html>

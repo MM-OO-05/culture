@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <title>灯影千年 · 中国皮影戏</title>
+  <meta name="description" content="中国皮影戏主题网站：溯源两千年灯影，认识制作技艺与生旦净丑，在线体验挑灯看戏。">
+  <meta name="theme-color" content="#241C18">
+  <!-- 部署到正式域名后，把下面三处 example.com 换成你的域名 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="灯影千年 · 中国皮影戏">
+  <meta property="og:title" content="灯影千年 · 中国皮影戏">
+  <meta property="og:description" content="中国皮影戏主题网站：溯源两千年灯影，认识制作技艺与生旦净丑，在线体验挑灯看戏。">
+  <meta property="og:image" content="https://example.com/images/banner-index.webp">
+  <meta property="og:url" content="https://example.com/index.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/base.css?v=32">
+  <link rel="stylesheet" href="css/layout.css?v=32">
+  <link rel="stylesheet" href="css/components.css?v=32">
+  <link rel="stylesheet" href="css/pages.css?v=32">
+</head>
+<body>
+
+  <!-- ==================== 顶部导航（sticky 吸顶） ==================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <!-- 皮影 Logo：侧脸头茬 + 两根翎子，线描风格 -->
+      <a class="brand" href="index.html" title="返回首页">
+        <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="灯影千年皮影标志">
+          <g fill="none" stroke="#8C4A2F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M22 56c0-9-3-14-3-21 0-9 6-16 15-16 8 0 13 5 13 12 0 5-3 8-7 9l-3 1c-1 5 1 9 3 13"></path>
+            <path d="M36 18c2-5 6-9 12-10"></path>
+            <path d="M41 21c3-4 8-7 13-5"></path>
+          </g>
+          <circle cx="31" cy="26" r="1.7" fill="#9E2B25"></circle>
+          <path d="M25 33c3 2 6 2 9 0" stroke="#9E2B25" stroke-width="1.4" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">灯影千年</span>
+          <span class="brand-en">Shadow Puppetry</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">首页</a></li>
+          <li><a href="history.html">皮影溯源</a></li>
+          <li><a href="craft.html">制作技艺</a></li>
+          <li><a href="gallery.html">影人图鉴</a></li>
+          <li><a href="experience.html">互动体验</a></li>
+          <li><a href="about.html">传承与关于</a></li>
+        </ul>
+      </nav>
+
+      <span class="nav-seal" title="皮影"><img src="images/piyingkez.png" alt="皮影印章" width="400" height="403" decoding="async"></span>
+    </div>
+  </header>
+
+  <a class="skip-link" href="#main-content">跳转到主内容</a>
+  <main id="main-content" tabindex="-1">
+  <!-- ==================== 主视觉 Banner：开戏 ==================== -->
+  <section class="hero">
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">国家级非物质文化遗产 · 人类非遗代表作</p>
+        <h1>灯影千年</h1>
+        <p class="hero-sub">一张驴皮，一盏油灯，演尽千年悲欢</p>
+        <p class="hero-desc">
+          皮影戏以兽皮镂刻成影人，借灯取影、隔幕作场。灯亮起，锣鼓一响，
+          影人便从纸上江湖走了进来。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--solid" href="history.html">开始看戏</a>
+          <a class="btn btn--ghost" href="craft.html">动手做一张</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 主题引言：竖排 + 横排 ==================== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="intro">
+        <div class="intro-poem" aria-label="皮影戏题词">
+          <span>一口道尽千古事</span>
+          <span>双手对舞百万兵</span>
+          <span>灯下影中人未散</span>
+        </div>
+        <div class="intro-text">
+          <h2>灯一亮，戏就开场</h2>
+          <p>
+            皮影戏又叫 “影子戏”“灯影戏”，是民间最早的光影艺术。艺人藏在幕布之后，用竹签操纵影人，配着唱腔与锣鼓，一雕一刻的皮革便有了骨血。台上一桌二椅不必真搬上来，千军万马也不过几根竹签调遣。观众隔着一方白幕，看灯影里的小人演尽悲欢，这便是皮影戏；而那些身段、脸谱、楼台车马，都是民间艺人手工雕镂、彩绘而成的皮质影偶，也就叫作 “皮影”。在电影、电视尚未出现的年代，它曾是乡间最热闹的娱乐之一。
+          </p>
+          <p class="note">
+            相传其源起于汉代“弄影”之说，有文献与实物可证的成熟影戏则一般认为出现在宋代。
+          </p>
+          <span class="seal" aria-hidden="true"><img src="images/piyingkez1.png" alt="" width="420" height="422" loading="lazy" decoding="async"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 四大板块卡片（目录） ==================== -->
+  <section class="section section--yuebai" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>四扇门，四种看法</h2>
+        <p class="sub">溯源 · 技艺 · 图鉴 · 体验</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="grid grid--4">
+        <article class="card reveal">
+          <div class="frame frame--haitang">
+            <img src="images/card-index-01.jpg" alt="汉代帷帐内灯前映出的女子侧影插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <h3>皮影溯源</h3>
+          <p>从“弄影”的相传之说，到宋元瓦舍里的成熟影戏，一条线牵出两千年，再落到十二出常演的老戏。</p>
+          <a class="enter" href="history.html">进入溯源页</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="frame frame--haitang">
+            <img src="images/card-index-02.jpg" alt="工作台上正在镂刻的半透明影人与刻刀插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <h3>制作技艺</h3>
+          <p>选皮、制皮、画稿、镂刻、敷色、发汗熨平、缀结、装杆，八道关一道不省。</p>
+          <a class="enter" href="craft.html">看八道工序</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="frame frame--haitang">
+            <img src="images/card-index-03.jpg" alt="木展板上并排陈列的四个行当皮影插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <h3>影人图鉴</h3>
+          <p>生旦净丑，各有脸谱与身段。放大看一件影人的镂刻细节。</p>
+          <a class="enter" href="gallery.html">翻看图鉴</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="frame frame--haitang">
+            <img src="images/card-index-04.jpg" alt="灯前双手举起皮影试影、孩子围观的插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <h3>互动体验</h3>
+          <p>答三道小题，摸清影戏的门道；也可以预约一场线下体验。</p>
+          <a class="enter" href="experience.html">去试一试</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 数字统计：一眼看清分量 ==================== -->
+  <section class="section stats-band" aria-label="皮影戏关键数字">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <strong class="stat-num">2000<span>年</span></strong>
+          <span class="stat-label">流传历史</span>
+        </div>
+        <div class="stat reveal">
+          <strong class="stat-num">8<span>道</span></strong>
+          <span class="stat-label">制作工序</span>
+        </div>
+        <div class="stat reveal">
+          <strong class="stat-num">3<span>处</span></strong>
+          <span class="stat-label">地方流派</span>
+        </div>
+        <div class="stat reveal">
+          <strong class="stat-num">1<span>项</span></strong>
+          <span class="stat-label">人类非遗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 流派图文区（float 浮动布局） ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>一脉灯影，几处口音</h2>
+        <p class="sub">同为影人，造型与唱腔各有乡音</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="clear-fix">
+        <!-- 第一段：左图右文 -->
+        <article class="school">
+          <div class="school-media">
+            <div class="frame frame--moon">
+              <img src="images/figure-jing.png" alt="陕西东路皮影净角影人，豹头环眼、插翎子" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <p class="caption">陕西东路皮影：粗中见骨</p>
+          </div>
+          <div class="school-text">
+            <h3>陕西东路皮影</h3>
+            <p class="school-tagline">造型夸张，刻工刚劲，唱腔高亢</p>
+            <ul class="diamond-list">
+              <li><strong>造型：</strong>头大身短，豹头环眼，大块面镂空配粗线，远看也立得住。</li>
+              <li><strong>唱腔：</strong>多用碗碗腔、老腔，声调高亢，一句拖腔能压过锣鼓。</li>
+              <li><strong>剧目：</strong>多演历史演义与武打段子，一人可兼唱数角。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 第二段：右图左文（反向） -->
+        <article class="school">
+          <div class="school-media">
+            <div class="frame frame--moon">
+              <img src="images/figure-dan.png" alt="唐山皮影旦角影人，发髻繁密、衣纹细腻" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <p class="caption">唐山皮影：细中见秀</p>
+          </div>
+          <div class="school-text">
+            <h3>唐山皮影</h3>
+            <p class="school-tagline">驴皮薄透，雕工繁密，唱腔婉转</p>
+            <ul class="diamond-list">
+              <li><strong>造型：</strong>脸型瘦长，鼻梁挺直，头饰与衣纹细如发丝，透光时最好看。</li>
+              <li><strong>唱腔：</strong>以乐亭影调为基础，婉转清亮，行腔讲究“甩腔”。</li>
+              <li><strong>剧目：</strong>才子佳人戏与神话戏见长，讲究唱词的韵味。</li>
+            </ul>
+          </div>
+        </article>
+      
+        <!-- 第三段：左图右文 -->
+        <article class="school">
+          <div class="school-media">
+            <div class="frame frame--moon">
+              <img src="images/figure-sheng.png" alt="四川灯影武生影人，盔帽插翎、靠旗层叠" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <p class="caption">四川灯影：人高影大</p>
+          </div>
+          <div class="school-text">
+            <h3>四川灯影</h3>
+            <p class="school-tagline">个头最大，脸谱近川剧，锣鼓点密</p>
+            <ul class="diamond-list">
+              <li><strong>造型：</strong>各地影人里个头偏大的那一类，脸谱照着川剧来，盔帽翎子做足，靠旗层层叠叠。</li>
+              <li><strong>唱腔：</strong>早年多用川剧高腔、胡琴腔，锣鼓点密，一开腔就有戏台的火气。</li>
+              <li><strong>剧目：</strong>连台本戏多，《白蛇传》《杨家将》一类能一连演上十几天。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 第四段：右图左文（反向） -->
+        <article class="school">
+          <div class="school-media">
+            <div class="frame frame--moon">
+              <img src="images/figure-chou.png" alt="海宁皮影丑角影人，圆脸短身、手摇团扇" width="620" height="827" loading="lazy" decoding="async">
+            </div>
+            <p class="caption">海宁皮影：小巧灵便</p>
+          </div>
+          <div class="school-text">
+            <h3>海宁皮影</h3>
+            <p class="school-tagline">影人小巧，水乡清音，一出戏换几个头茬</p>
+            <ul class="diamond-list">
+              <li><strong>造型：</strong>尺寸比北方影人小一号，脸型圆润，衣纹疏朗，用色清透，灯一亮就显轻巧。</li>
+              <li><strong>唱腔：</strong>掺了当地滩簧与民歌小调，配二胡、笛子，声口柔，夜里听着不吵。</li>
+              <li><strong>剧目：</strong>民间故事与生活小戏见长，丑角戏讨喜，常靠换头茬一人串数角。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 精彩片段：视频 + 说明小表 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>听一段，看一段</h2>
+        <p class="sub">影窗之后，锣鼓与唱腔才是主角</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="showcase">
+        <div class="video-col">
+          <div class="video-box">
+            <video id="home-video" playsinline preload="none" controls poster="images/banner-index.webp" aria-label="皮影戏演出片段">
+              <source src="video/performance.mp4" type="video/mp4">
+              您的浏览器不支持视频播放，请更换浏览器观看。
+            </video>
+            <div class="video-cover" style="background-image:url('images/banner-index.webp')" role="button" tabindex="0" aria-label="播放演示片段">
+              <span class="play-coin" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="video-note">演示片片段来自抖音用户原视频，<a href="https://www.iesdouyin.com/share/video/7701310775691988224" target="_blank" rel="noopener">查看原视频</a>（仅供学习交流，版权归原作者所有）。</p>
+        </div>
+
+        <div class="info-col">
+          <h3>灯下三人戏</h3>
+          <p>
+            一场影戏通常只要三五个艺人：一人主唱兼操纵，一人司鼓板，一人拉弦。
+            影窗不过一丈见方，却要演出千军万马与四季更替。
+          </p>
+          <div class="table-wrap">
+            <table class="data">
+              <caption>影窗里的常见段落</caption>
+              <thead>
+                <tr>
+                  <th scope="col">段落</th>
+                  <th scope="col">常见行当</th>
+                  <th scope="col">看什么</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>开场锣</td>
+                  <td>无影人</td>
+                  <td>锣鼓先立规矩，招徕观众</td>
+                </tr>
+                <tr>
+                  <td>亮相</td>
+                  <td>生、净</td>
+                  <td>影人转身、抖翎，定住一个姿势</td>
+                </tr>
+                <tr>
+                  <td>武打</td>
+                  <td>武生、丑</td>
+                  <td>竹签分合，两人影在幕上错身而过</td>
+                </tr>
+                <tr>
+                  <td>收场</td>
+                  <td>旦</td>
+                  <td>一句拖腔落板，灯渐暗</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 页脚：版权 / 制作人员 / 联系方式 ==================== -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>灯影千年</h3>
+        <p>本站为“中国传统文化·皮影戏”主题原创网站，站内文字、插画、影人图形与音频均为原创或经 AI 辅助生成后二次加工，仅供学习交流，未经许可不得商用。</p>
+        <p class="copyright">© 2026.12.22　刘婧毓</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>制作人员</h3>
+        <ul>
+          <li>刘婧毓</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>反馈与说明</h3>
+        <ul>
+          <li>反馈：<a href="about.html#guestbook">观众留言板</a></li>
+          <li>说明：<a href="about.html#contact">联系与反馈</a></li>
+        </ul>
+      </div>
+      <p class="footer-bottom">本站以 HTML + CSS + JavaScript 编写，仅图鉴页与溯源页引入 Swiper 轮播库</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="返回顶部">顶</button>
+
+  <script src="js/main.js?v=32"></script>
+</body>
+</html>

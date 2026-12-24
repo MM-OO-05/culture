@@ -1,0 +1,190 @@
+@charset "utf-8";
+/* =========================================================
+   base.css —— 重置、色彩变量、字体、通用元素
+   站点：灯影千年 · 中国皮影戏（原创设计）
+   ========================================================= */
+
+/* ---------- 1. 全站色彩变量（取“灯下皮影”实景之色） ---------- */
+:root {
+  --xuanzhi: #F6F1E3;   /* 宣纸：页面底色 */
+  --yuebai: #E9E2D0;    /* 月白：卡片、表格隔行、输入框 */
+  --mohei: #241C18;     /* 墨黑：正文文字 */
+  --daiqing: #2E4A52;   /* 黛青：标题与深色块 */
+  --dianlan: #1B3A4B;   /* 靛蓝：页脚、暗角 */
+  --zhusha: #9E2B25;    /* 朱砂：主强调色 */
+  --zheshi: #8C4A2F;    /* 赭石：次强调色 */
+  --tenghuang: #C9A227; /* 藤黄：灯晕、分隔线、hover */
+  --zhushi: #6B5B4E;    /* 注释文字 */
+
+  /* 字体栈：中文优先、西文兜底，避免方框乱码 */
+  --font-title: "KaiTi", "STKaiti", "SimSun", serif;
+  --font-body: "SimSun", "Songti SC", "STSong", serif;
+  --font-hei: "SimHei", "Heiti SC", "Microsoft YaHei", sans-serif;
+  --font-num: "Times New Roman", "SimSun", serif;
+
+  --shadow-soft: 0 10px 26px rgba(36, 28, 24, .10);
+  --shadow-hover: 0 18px 38px rgba(36, 28, 24, .18);
+}
+
+/* ---------- 2. 重置与盒子模型（统一 border-box，便于算尺寸） ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;      /* 锚点跳转平滑滚动 */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--mohei);
+  background-color: var(--xuanzhi);
+  /* 背景样式：宣纸颗粒 + 极淡万字纹，两层叠加 */
+  background-image:
+    radial-gradient(rgba(140, 74, 47, .05) 1px, transparent 1px),
+    repeating-linear-gradient(45deg, rgba(140, 74, 47, .028) 0 2px, transparent 2px 9px);
+  background-size: 6px 6px, 22px 22px;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--zheshi);
+  text-decoration: none;
+  transition: color .28s ease, opacity .28s ease;
+}
+
+a:hover {
+  color: var(--zhusha);
+}
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 200;
+  padding: 8px 14px;
+  color: #F6F1E3;
+  background: var(--dianlan);
+  border: 2px solid var(--tenghuang);
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ---------- 3. 标题层级（楷体主标题 / 宋体加粗次级标题） ---------- */
+h1, h2, h3, h4 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--daiqing);
+}
+
+h1 { font-size: 32px; letter-spacing: 2px; }
+h2 { font-size: 24px; }
+h3 { font-family: var(--font-hei); font-size: 18px; font-weight: 500; }
+
+p {
+  text-indent: 2em;              /* 中文正文首行缩进两字 */
+  margin-bottom: .8em;
+}
+
+/* ---------- 4. 通用段落与文字工具类 ---------- */
+.lead {
+  font-size: 17px;
+  color: var(--daiqing);
+  text-indent: 2em;
+}
+
+.note {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--zhushi);
+  text-indent: 0;
+}
+
+.num {
+  font-family: var(--font-num);
+  letter-spacing: 1px;
+}
+
+/* 引用块：用于“关键细节”“老艺人的话” */
+blockquote.inset {
+  position: relative;
+  margin: 18px 0;
+  padding: 14px 18px 14px 30px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--zheshi);
+  background: rgba(233, 226, 208, .55);
+  border-left: 3px solid var(--tenghuang);
+  text-indent: 0;
+}
+
+blockquote.inset::before {
+  content: "“";
+  position: absolute;
+  left: 8px;
+  top: 2px;
+  font-family: var(--font-title);
+  font-size: 30px;
+  color: rgba(158, 43, 37, .35);
+}
+
+/* 首字下沉：用于传说引入段 */
+p.drop-cap::first-letter {
+  float: left;
+  margin: 6px 10px 0 0;
+  font-family: var(--font-title);
+  font-size: 58px;
+  line-height: 1;
+  color: var(--zhusha);
+}
+
+/* ---------- 5. 按需滚动进场动画（由 main.js 添加 is-visible） ---------- */
+/* 统一约定：<html> 上没有 js 类时（脚本被禁用），所有内容直接可见 */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* 尊重系统的“减少动画”偏好：全站统一关闭过渡与平滑滚动 */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

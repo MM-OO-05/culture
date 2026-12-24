@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <title>制作技艺 · 一张驴皮的八道关</title>
+  <meta name="description" content="从选皮到装杆，逐道拆解中国皮影戏的传统制作工序、原料工具与手工成本。">
+  <meta name="theme-color" content="#241C18">
+  <!-- 部署到正式域名后，把下面三处 example.com 换成你的域名 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="灯影千年 · 中国皮影戏">
+  <meta property="og:title" content="制作技艺 · 一张驴皮的八道关">
+  <meta property="og:description" content="从选皮到装杆，逐道拆解中国皮影戏的传统制作工序、原料工具与手工成本。">
+  <meta property="og:image" content="https://example.com/images/craft-step-01.webp">
+  <meta property="og:url" content="https://example.com/craft.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/base.css?v=32">
+  <link rel="stylesheet" href="css/layout.css?v=32">
+  <link rel="stylesheet" href="css/components.css?v=32">
+  <link rel="stylesheet" href="css/pages.css?v=32">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" title="返回首页">
+        <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="灯影千年皮影标志">
+          <g fill="none" stroke="#8C4A2F" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M22 56c0-9-3-14-3-21 0-9 6-16 15-16 8 0 13 5 13 12 0 5-3 8-7 9l-3 1c-1 5 1 9 3 13"></path>
+            <path d="M36 18c2-5 6-9 12-10"></path>
+            <path d="M41 21c3-4 8-7 13-5"></path>
+          </g>
+          <circle cx="31" cy="26" r="1.7" fill="#9E2B25"></circle>
+          <path d="M25 33c3 2 6 2 9 0" stroke="#9E2B25" stroke-width="1.4" fill="none" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">灯影千年</span>
+          <span class="brand-en">Shadow Puppetry</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="history.html">皮影溯源</a></li>
+          <li><a href="craft.html" class="active" aria-current="page">制作技艺</a></li>
+          <li><a href="gallery.html">影人图鉴</a></li>
+          <li><a href="experience.html">互动体验</a></li>
+          <li><a href="about.html">传承与关于</a></li>
+        </ul>
+      </nav>
+
+      <aside class="music-player is-collapsed" aria-label="背景音乐控制">
+        <button class="music-btn" type="button" aria-label="播放背景音乐">
+          <span class="icon-play"></span>
+          <span class="icon-pause"></span>
+        </button>
+        <input class="music-vol" type="range" min="0" max="100" value="30" aria-label="背景音乐音量">
+        <span class="music-label">中阮与木鱼</span>
+        <button class="music-toggle" type="button">展开</button>
+      </aside>
+      <span class="nav-seal" title="皮影"><img src="images/piyingkez.png" alt="皮影印章" width="400" height="403" decoding="async"></span>
+    </div>
+  </header>
+
+  <a class="skip-link" href="#main-content">跳转到主内容</a>
+  <main id="main-content" tabindex="-1">
+  <section class="page-head">
+    <div class="container">
+      <h1>制作技艺</h1>
+      <p class="page-desc">一张驴皮要变成能唱能打的人，中间隔着八道关，一道都省不得。</p>
+      <p class="breadcrumb"><a href="index.html">首页</a><span>／</span>制作技艺</p>
+    </div>
+  </section>
+
+  <!-- ==================== 原料与工具 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="tools">
+        <div class="tools-media">
+          <div class="frame frame--scroll">
+            <img src="images/card-index-02.jpg" alt="工作台上摊开的半透明驴皮、刻刀与颜料碟" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="caption">一张皮、几把刀、三碟颜料，就是一整套家当</p>
+        </div>
+
+        <div class="tools-text">
+          <h2>先认识这些家什</h2>
+          <p>
+            传统影人多用驴皮，也有牛皮、羊皮。皮子要选厚薄均匀的部位，泡软、刮薄、绷平，
+            透光看时没有厚斑，才算合用的料。工具并不复杂，难的是手上那点分寸：
+            刀走得快了会豁，慢了会毛边，一张皮往往要刻上几千刀。
+          </p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption>表 1　主要原料与工具</caption>
+              <thead>
+                <tr>
+                  <th scope="col">材料／工具</th>
+                  <th scope="col">用途</th>
+                  <th scope="col">传统做法</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>驴皮</td>
+                  <td>刻制影人</td>
+                  <td>泡皮、刮薄、绷平，阴干至半透明</td>
+                </tr>
+                <tr>
+                  <td>刻刀</td>
+                  <td>镂刻纹样</td>
+                  <td>不同刀口分工，平口刻直线，尖刀走细纹</td>
+                </tr>
+                <tr>
+                  <td>蜡板</td>
+                  <td>垫在皮下承刀</td>
+                  <td>蜂蜡与松香调成，软硬适中不伤刀口</td>
+                </tr>
+                <tr>
+                  <td>颜料</td>
+                  <td>敷色</td>
+                  <td>朱砂、藤黄、墨等矿物或植物色，透明敷染</td>
+                </tr>
+                <tr>
+                  <td>竹签与细线</td>
+                  <td>装杆与缀结</td>
+                  <td>颈、手、脚三处装杆，关节以棉线连缀</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 八道工序流程条 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>八道关，一道不省</h2>
+        <p class="sub">选皮 → 制皮 → 画稿 → 镂刻 → 敷色 → 发汗熨平 → 缀结 → 装杆</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <ol class="flow reveal">
+        <li id="step-1"><a href="#process-1">选皮</a></li>
+        <li id="step-2"><a href="#process-1">制皮</a></li>
+        <li id="step-3"><a href="#process-2">画稿</a></li>
+        <li id="step-4"><a href="#process-2">镂刻</a></li>
+        <li id="step-5"><a href="#process-3">敷色</a></li>
+        <li id="step-6"><a href="#process-3">发汗熨平</a></li>
+        <li id="step-7"><a href="#process-4">缀结</a></li>
+        <li id="step-8"><a href="#process-4">装杆</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ==================== 四组工序详解 ==================== -->
+  <section class="section">
+    <div class="container">
+      <article class="process reveal" id="process-1">
+        <div class="p-media">
+          <div class="frame frame--haitang">
+            <img src="images/craft-step-01.webp" alt="双手逆光展开生驴皮查看透光度的工序插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="craft-note"><span aria-hidden="true">壹</span>逆光照皮看厚薄，刮净肉膜，绷框阴干</p>
+        </div>
+        <div class="p-text" data-no="第 1–2 关">
+          <h3>选皮 · 制皮</h3>
+          <p>
+            先看皮：厚薄匀不匀、有没有疤痕，逆着光一照便知。合用的皮要泡在清水里软化，
+            再用刮刀一点点刮去肉膜，刮到能透光而不破。刮好的皮绷在木框上阴干，
+            急不得——晒狠了会翘，阴得不够会返潮。
+          </p>
+          <blockquote class="inset">关键细节：皮子刮得越薄，敷色后越透亮，但也越经不起重手。</blockquote>
+        </div>
+      </article>
+
+      <article class="process reveal" id="process-2">
+        <div class="p-media">
+          <div class="frame frame--haitang">
+            <img src="images/craft-step-02.webp" alt="手持刻刀在驴皮上刻出铠甲鳞纹的工序插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="craft-note"><span aria-hidden="true">贰</span>纸样针描轮廓，靠腕劲走刀，刻线如写字</p>
+        </div>
+        <div class="p-text" data-no="第 3–4 关">
+          <h3>画稿 · 镂刻</h3>
+          <p>
+            老艺人多有祖传的纸样稿，按行当取稿，覆在皮上以针尖描出轮廓，再换刻刀由粗到细。
+            铠甲用大块面，衣纹用细线，讲究“刻线如写字，起落有锋”。一件武生影人，
+            细密的鳞纹往往要刻上数千刀。
+          </p>
+          <blockquote class="inset">关键细节：刀不能压着皮推，要靠手腕的寸劲“走”过去，走刀才不毛边。</blockquote>
+        </div>
+      </article>
+
+      <article class="process reveal" id="process-3">
+        <div class="p-media">
+          <div class="frame frame--haitang">
+            <img src="images/craft-step-03.webp" alt="毛笔为半透明影人衣襟敷色的工序插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="craft-note"><span aria-hidden="true">叁</span>色薄分层上，发汗压平，日后才不卷边</p>
+        </div>
+        <div class="p-text" data-no="第 5–6 关">
+          <h3>敷色 · 发汗熨平</h3>
+          <p>
+            敷色讲究“透明”，色要薄，一层层染上去，透光时才见层次。朱砂点甲、藤黄描光、
+            墨色勾边，红黄相间而不俗。敷好色的皮还要“发汗”：用温热的重物压住，把潮气逼出来，
+            皮张才平整服帖，日后不易卷边。
+          </p>
+          <blockquote class="inset">关键细节：颜色宁淡勿浓，浓了不透光，影人就成了纸片。</blockquote>
+        </div>
+      </article>
+
+      <article class="process reveal" id="process-4">
+        <div class="p-media">
+          <div class="frame frame--haitang">
+            <img src="images/craft-step-04.webp" alt="用细棉线把影人关节缀结起来并装杆的工序插画" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <p class="craft-note"><span aria-hidden="true">肆</span>关节缀棉线、颈手装竹签，影人才动得起来</p>
+        </div>
+        <div class="p-text" data-no="第 7–8 关">
+          <h3>缀结 · 装杆</h3>
+          <p>
+            影人是“拼”出来的：头、身、四肢分件刻好，再用棉线在关节处连缀，松紧要试。
+            太紧动作滞，太松影人散架。最后在颈、双手、双脚装上竹签，一副影人便有了可操纵的骨架，
+            举到灯前试影，动作顺不顺，一照就知道。
+          </p>
+          <blockquote class="inset">关键细节：装杆的角度决定动作好不好看，老艺人常在灯前反复试到满意为止。</blockquote>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== 工序短片：竖屏实拍 · 影窗式展台 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>跟着镜头，走一遍八道工序</h2>
+        <p class="sub">一段真人实拍，记录从一张皮到一盏影的诞生</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="showcase showcase--stage">
+        <div class="video-col">
+          <div class="stage-frame">
+            <span class="stage-glow" aria-hidden="true"></span>
+            <div class="video-box video-box--vertical">
+              <video id="craft-video" playsinline preload="none" controls poster="images/craft-video-poster.jpg" aria-label="皮影制作八道工序实拍短片">
+                <source src="video/zhizuogongyi.mp4" type="video/mp4">
+                您的浏览器不支持视频播放，请更换浏览器观看。
+              </video>
+              <div class="video-cover" style="background-image:url('images/craft-video-poster.jpg')" role="button" tabindex="0" aria-label="播放八道工序实拍短片">
+                <span class="play-coin" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <p class="video-note"><a href="https://www.iesdouyin.com/share/video/7579066952371539200" target="_blank" rel="noopener">查看原视频</a>（仅供学习交流，版权归原作者所有），点铜钱播放，或点右侧时间点直接跳到某道工序。</p>
+        </div>
+
+        <div class="info-col">
+          <h3>八道工序 · 章节</h3>
+          <p class="chapter-lead">镜头跟着手艺人的手，从泡皮一路走到灯下试影。点时间点即可跳转。</p>
+          <ul class="chapter-list chapter-list--stage">
+            <li><button type="button" data-video="craft-video" data-time="0">00:00</button><span>选皮 · 泡皮：先看透光，再下水</span></li>
+            <li><button type="button" data-video="craft-video" data-time="29">00:29</button><span>刮皮 · 制皮：一刀一刀刮到透亮</span></li>
+            <li><button type="button" data-video="craft-video" data-time="119">01:49</button><span>画稿：把纹样描上皮面</span></li>
+            <li><button type="button" data-video="craft-video" data-time="184">03:04</button><span>镂刻：刀走纹路，起落有锋</span></li>
+            <li><button type="button" data-video="craft-video" data-time="243">04:03</button><span>敷色：色薄透光，层层晕染</span></li>
+            <li><button type="button" data-video="craft-video" data-time="300">05:00</button><span>发汗熨平：皮张服帖不卷边</span></li>
+            <li><button type="button" data-video="craft-video" data-time="367">06:07</button><span>缀结 · 装杆：关节连缀，三杆定势</span></li>
+            <li><button type="button" data-video="craft-video" data-time="422">07:02</button><span>试灯成影：举到灯前，影人活了</span></li>
+          </ul>
+          <p class="note">点击章节时间可跳到对应片段——这是本站为长视频做的小交互。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+      <!-- ==================== 一道工序，几个时辰 ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>一道工序，几个时辰</h2>
+          <p class="sub">老话说“一个时辰”，约合现在的两个小时；这里的时数按传统手工做法记</p>
+          <div class="cloud-line" aria-hidden="true"></div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data">
+            <caption>表 2　八道工序的大致耗时</caption>
+            <thead>
+              <tr>
+                <th scope="col">工序</th>
+                <th scope="col">大致耗时</th>
+                <th scope="col">讲究</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>选皮 · 制皮</td>
+                <td>泡皮三五天，刮膜阴干看天</td>
+                <td>皮要透光均匀、厚薄一致，后面的刀才走得动</td>
+              </tr>
+              <tr>
+                <td>画稿</td>
+                <td>半日到一日</td>
+                <td>线稿走顺了，镂刻时才不打架</td>
+              </tr>
+              <tr>
+                <td>镂刻</td>
+                <td>一件影人十天到一月</td>
+                <td>一刀一顿，手要稳，刻刀久置会钝</td>
+              </tr>
+              <tr>
+                <td>敷色</td>
+                <td>两三日，上一层等一层干</td>
+                <td>色薄分层，宁可多上几遍，日后才不卷边</td>
+              </tr>
+              <tr>
+                <td>发汗熨平</td>
+                <td>一两个时辰，再压一夜</td>
+                <td>夹在棉纸里压平，第二天影人才服帖</td>
+              </tr>
+              <tr>
+                <td>缀结</td>
+                <td>一件两三日</td>
+                <td>关节线的松紧，决定影人动起来活不活</td>
+              </tr>
+              <tr>
+                <td>装杆</td>
+                <td>半日</td>
+                <td>签子位置偏一点，操纵的手就先觉出沉</td>
+              </tr>
+              <tr>
+                <td>一整箱影人</td>
+                <td>常以月计</td>
+                <td>慢工出的活，能演十几年</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 手艺人的话 ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>手艺人的话</h2>
+        <p class="sub">据老艺人口述资料与创作性拟写整理</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="grid grid--3">
+        <div class="quote-card reveal">
+          刻坏一张皮不心疼，心疼的是那几天的功夫。
+          <cite>——据老艺人口述整理</cite>
+        </div>
+        <div class="quote-card reveal">
+          影人上了灯才活，不上灯，它只是一张皮。
+          <cite>——创作性拟写</cite>
+        </div>
+        <div class="quote-card reveal">
+          唱腔可以学，刀上的分寸得自己磨出来。
+          <cite>——据老艺人口述整理</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 传统手工与当代制作对比 ==================== -->
+  <section class="section section--yuebai">
+    <div class="container">
+      <div class="section-head">
+        <h2>手工与工业，得失之间</h2>
+        <p class="sub">不站队，只把差别摊开看</p>
+        <div class="cloud-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data">
+          <caption>表 3　传统手工与当代制作的对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">环节</th>
+              <th scope="col">传统手工</th>
+              <th scope="col">现代工艺</th>
+              <th scope="col">得失</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>选皮</td>
+              <td>逐张透光挑选，阴干数月</td>
+              <td>PVC 片、赛璐珞片直接裁切</td>
+              <td>材料稳定但少了皮的温润</td>
+            </tr>
+            <tr>
+              <td>镂刻</td>
+              <td>手工刻数千刀，纹样随人变化</td>
+              <td>激光雕刻，效率高、可复制</td>
+              <td>精度统一，刀味随之消失</td>
+            </tr>
+            <tr>
+              <td>敷色</td>
+              <td>矿物色透明敷染，层层叠加</td>
+              <td>印刷或喷绘，一次成型</td>
+              <td>色彩鲜艳，透光层次减弱</td>
+            </tr>
+            <tr>
+              <td>连缀</td>
+              <td>棉线手工缀结，松紧靠手感</td>
+              <td>铆钉、金属环固定</td>
+              <td>耐用度提升，动作略生硬</td>
+            </tr>
+            <tr>
+              <td>装杆</td>
+              <td>竹签三根，依动作习惯调整角度</td>
+              <td>标准化杆位</td>
+              <td>便于教学，个性减少</td>
+            </tr>
+            <tr>
+              <td>传承</td>
+              <td>师徒口传心授，周期长</td>
+              <td>课程、体验工坊快速入门</td>
+              <td>入门容易，深功仍需时间</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>灯影千年</h3>
+        <p>本站为“中国传统文化·皮影戏”主题原创网站，站内文字、插画、影人图形与音频均为原创或经 AI 辅助生成后二次加工，仅供学习交流，未经许可不得商用。</p>
+        <p class="copyright">© 2026.12.22　刘婧毓</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>制作人员</h3>
+        <ul>
+          <li>刘婧毓</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>反馈与说明</h3>
+        <ul>
+          <li>反馈：<a href="about.html#guestbook">观众留言板</a></li>
+          <li>说明：<a href="about.html#contact">联系与反馈</a></li>
+        </ul>
+      </div>
+
+      <p class="footer-bottom">本站以HTML + CSS + JavaScript 编写，仅图鉴页与溯源页引入 Swiper 轮播库</p>
+    </div>
+  </footer>
+
+  <audio id="bgm" src="audio/bgm-craft.mp3" preload="auto" loop></audio>
+  <button class="to-top" type="button" aria-label="返回顶部">顶</button>
+
+  <script src="js/main.js?v=32"></script>
+  <script src="js/music.js?v=33"></script>
+</body>
+</html>
